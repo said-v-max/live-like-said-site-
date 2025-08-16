@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Live Like SAID</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; line-height:1.6; }
+    header { background:#111; color:#fff; padding:1.5rem; text-align:center; }
+    nav a { color:#fff; margin:0 10px; text-decoration:none; }
+    section { padding:2rem; }
+    h2 { margin-bottom:1rem; }
+    .products, .redbubble { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .card { border:1px solid #ddd; border-radius:10px; padding:1rem; text-align:center; }
+    form { max-width:400px; margin:auto; display:flex; flex-direction:column; }
+    input, textarea { margin-bottom:1rem; padding:0.5rem; border:1px solid #ccc; border-radius:5px; }
+    button { background:#111; color:#fff; padding:0.7rem; border:none; border-radius:5px; cursor:pointer; }
+    button:hover { background:#333; }
+    footer { background:#111; color:#fff; text-align:center; padding:1rem; margin-top:2rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Live Like SAID</h1>
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#redbubble">Redbubble</a>
+      <a href="#contact">Contact</a>
+      <a href="#mailing">Join Mailing List</a>
+    </nav>
+  </header>
+
+  <section id="shop">
+    <h2>Shop</h2>
+    <div class="products">
+      <div class="card">
+        <h3>Live Like SAID – Ebook + App</h3>
+        <p>Get the full guide and lifestyle tracker app.</p>
+        <a href="https://payhip.com/b/rmdlW" target="_blank">
+          <button>Buy on Payhip</button>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="redbubble">
+    <h2>My Redbubble Work</h2>
+    <div class="redbubble">
+      <div class="card">
+        <img src="https://ih1.redbubble.net/image.5364280640.4713/flat,750x,075,f-pad,750x1000,f8f8f8.jpg" alt="Design 1" width="100%">
+        <a href="https://www.redbubble.com/shop/ap/169854713?asc=u" target="_blank">
+          <button>View on Redbubble</button>
+        </a>
+      </div>
+      <div class="card">
+        <img src="https://ih1.redbubble.net/image.5364279849.4450/flat,750x,075,f-pad,750x1000,f8f8f8.jpg" alt="Design 2" width="100%">
+        <a href="https://www.redbubble.com/shop/ap/169854450?asc=u" target="_blank">
+          <button>View on Redbubble</button>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form action="https://formspree.io/f/xdkdvogz" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="_replyto" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <section id="mailing">
+    <h2>Join My Mailing List</h2>
+    <form action="https://formspree.io/f/xdkdvogz" method="POST">
+      <input type="email" name="_replyto" placeholder="Enter your email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Live Like SAID | Built by Said Elkahya</p>
+  </footer>
+</body>
+</html>
